@@ -33,9 +33,11 @@ Após o recarregamento, o módulo estará ativo. Confira os requisitos de compat
 > **Requisitos:** Foundry VTT 13+ e Beaver’s System Interface e Beaver’s Crafting
 >
 ### Créditos
-**Módulos Oficial Beaver’s System Interface e Beaver’s Crafting:** [AngryBeaver](https://github.com/AngryBeaver)
+**Módulos Oficial Beaver’s System Interface e Beaver’s Crafting:** [AngryBeaver](https://github.com/AngryBeaver), sob licença: [MIT](https://github.com/AngryBeaver/beavers-crafting/blob/main/LICENSE).
 
-**Tradução:** Português (PT-BR) por [Andersants](https://github.com/Andersants)
+**Tradução:** Português (PT-BR) por [Andersants](https://github.com/Andersants), sob licença: [Creativecommons](https://creativecommons.org/licenses/by/4.0/legalcode).
+
+
 >
 ### Observação
 **O uso dessas extensões é opcional.** Você pode jogar com o sistema base e adicionar os módulos conforme as necessidades da sua mesa.

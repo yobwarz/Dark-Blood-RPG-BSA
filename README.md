@@ -37,6 +37,7 @@ Após o recarregamento, o módulo estará ativo. Confira os requisitos de compat
 
 **Tradução:** Português (PT-BR) por [Andersants](https://github.com/Andersants), sob licença: [Creativecommons](https://creativecommons.org/licenses/by/4.0/legalcode).
 
+**Adaptador BSA:** Sangue Escuro: [Yob Warz](https://www.patreon.com/cw/EntrePlanos)
 
 >
 ### Observação

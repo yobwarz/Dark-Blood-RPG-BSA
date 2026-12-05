@@ -2,8 +2,8 @@
 ## 🧩 Módulos de Extensão (Opcional)
 O Sangue Escuro RPG pode ser complementado com módulos de extensão opcionais. Eles ampliam as funcionalidades do sistema, permitindo que cada grupo escolha as ferramentas que combinam com sua campanha.
 
-### 🛠️ Beaver's Crafting + BSA Sangue Escuro
-Beaver's Crafting é um módulo versátil para Foundry VTT focado em criação, progressão e atividades de tempo livre. Ele permite construir sistemas de crafting, árvores de habilidades, reputação, missões e treinamento de forma flexível e altamente configurável.
+### 🛠️ BSA Sangue Escuro
+O BSA do Sangue Escuro é um módulo que permite criar receitas para a fabricação de itens no mundo de Sangue Escuro e em suas expansões. Em cenários de sobrevivência, o mestre pode criar receitas e disponibilizá-las para que os jogadores fabriquem seus próprios itens. A integração com o Beaver’s System Interface e o Beaver’s Crafting torna esse processo simples e intuitivo.
 
 ### Principais qualidades
 🛠️ Sistema completo de crafting com ingredientes, custos, testes de habilidade e resultados personalizáveis.
@@ -47,7 +47,6 @@ Após o recarregamento, o módulo estará ativo. Confira os requisitos de compat
 >
 ### ☕ Apoie o projeto
 Se quiser contribuir com o desenvolvimento do Sangue Escuro RPG, me apoie pelo [Ko-fi](https://ko-fi.com/yobwrz) ou [Patreon](https://www.patreon.com/12868270/join). Toda contribuição é opcional e bem-vinda!
-
 
 
 ### Compatibilidade e dependências

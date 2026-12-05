@@ -132,6 +132,7 @@ export class SangueEscuroAdapter {
     }
     const host = root?.querySelector?.("[data-bsa-crafting]");
     if (!host) return;
+    host.classList.add("bsa-interface");
     const body = typeof tabBody === "string" ? $(tabBody).toArray() : tabBody.jquery ? tabBody.toArray() : [tabBody];
     host.replaceChildren(...body);
     // Conteúdo adicionado depois do _onRender do sistema: impedir que seus drops importem ingredientes na ficha.
@@ -149,7 +150,7 @@ export class SangueEscuroAdapter {
   }
 }
 
-/** O BSI 2.3.x não delega actorComponentListAdd ao adaptador. Interceptação restrita a este sistema. */
+/** O BSI até 2.5 não delega actorComponentListAdd ao adaptador. Interceptação restrita a este sistema. */
 export function installInventoryBridge(bsi) {
   if (bsi._bsaSangueEscuroInventory) return;
   const previous = bsi.actorComponentListAdd.bind(bsi);
@@ -204,7 +205,8 @@ export async function applyComponents(bsi, actor, components) {
     // Preservar marcações do Crafting (como isCrafted) e configurações de ferramenta.
     data.flags = foundry.utils.mergeObject(data.flags ?? {}, copy(component.flags ?? {}), { inplace: false });
     // Crafting é opcional: getFlag rejeita seu escopo quando está ausente/desativado.
-    const stackable = entity.type === "equipamento" && !entity.flags?.["beavers-crafting"]?.subtype;
+    const crafting = data.flags?.["beavers-crafting"];
+    const stackable = entity.type === "equipamento" && !crafting?.subtype && !crafting?.noStack;
     if (stackable) {
       const equal = (candidate) => component.isSame(candidate) && candidate.isSame(component);
       const row = rows.find((row) => row.left > 0 && equal(row.component) &&

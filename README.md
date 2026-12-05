@@ -45,3 +45,15 @@ Após o recarregamento, o módulo estará ativo. Confira os requisitos de compat
 ### ☕ Apoie o projeto
 Se quiser contribuir com o desenvolvimento do Sangue Escuro RPG, me apoie pelo [Ko-fi](https://ko-fi.com/yobwrz) ou [Patreon](https://www.patreon.com/12868270/join). Toda contribuição é opcional e bem-vinda!
 
+
+
+### Compatibilidade e dependências
+
+BSA — Sangue Escuro é o adaptador desenvolvido por **Yob Warz** para integrar o sistema Sangue Escuro aos módulos Beaver’s.
+
+- **Foundry VTT:** versão 13.
+- **Sangue Escuro:** versão 0.7.0 ou superior.
+- **Beaver’s System Interface:** versão 2.5.0, obrigatória para o adaptador.
+- **Beaver’s Crafting:** versão 4.20.0, necessária para usar as funcionalidades de criação e receitas. É declarada como recomendada no manifesto porque o adaptador depende diretamente do System Interface.
+
+Instale e ative as dependências antes de usar o adaptador no mundo. Versões diferentes das indicadas não estão declaradas como compatíveis nesta publicação.

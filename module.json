@@ -2,14 +2,18 @@
   "id": "bsa-sangue-escuro",
   "title": "BSA — Sangue Escuro",
   "description": "Adaptador do Sangue Escuro para Beaver's System Interface e Beaver's Crafting.",
-  "version": "0.1.4",
+  "version": "0.2.1",
   "compatibility": {
     "minimum": "13",
     "verified": "13"
   },
   "authors": [
     {
-      "name": "Yob Warz"
+      "name": "Yob Warz",
+      "url": "https://github.com/yobwarz",
+      "email": "torredomagoy1@gmail.com",
+      "patreon": "https://www.patreon.com/c/EntrePlanos",
+      "discord": "yobwarz#2320"
     }
   ],
   "esmodules": [
@@ -33,8 +37,9 @@
         "id": "beavers-system-interface",
         "type": "module",
         "compatibility": {
-          "minimum": "2.3.4",
-          "maximum": "2.3.5"
+          "minimum": "2.5.0",
+          "maximum": "2.5.0",
+          "verified": "2.5.0"
         },
         "manifest": "https://github.com/AngryBeaver/beavers-system-interface/releases/latest/download/module.json"
       }
@@ -44,14 +49,19 @@
         "id": "beavers-crafting",
         "type": "module",
         "compatibility": {
-          "minimum": "4.7.1",
-          "maximum": "4.7.1"
+          "minimum": "4.20.0",
+          "maximum": "4.20.0",
+          "verified": "4.20.0"
         },
         "manifest": "https://github.com/AngryBeaver/beavers-crafting/releases/latest/download/module.json"
       }
     ]
   },
+  "license": "https://github.com/yobwarz/Dark-Blood-RPG-BSA/blob/main/LICENSE",
+  "readme": "https://github.com/yobwarz/Dark-Blood-RPG-BSA/blob/main/README.md",
+  "bugs": "https://github.com/yobwarz/Dark-Blood-RPG-BSA/issues",
+  "changelog": "https://github.com/yobwarz/Dark-Blood-RPG-BSA/releases",
   "url": "https://github.com/yobwarz/Dark-Blood-RPG-BSA",
   "manifest": "https://raw.githubusercontent.com/yobwarz/Dark-Blood-RPG-BSA/main/module.json",
-  "download": "https://raw.githubusercontent.com/yobwarz/Dark-Blood-RPG-BSA/v0.1.4/dist/bsa-sangue-escuro.zip"
+  "download": "https://raw.githubusercontent.com/yobwarz/Dark-Blood-RPG-BSA/v0.2.1/dist/bsa-sangue-escuro.zip"
 }

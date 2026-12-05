@@ -2,4 +2,63 @@
 .sangue-escuro .bsa-fabricacao .actor-tab { max-width: 100%; }
 .sangue-escuro .bsa-fabricacao .actor-tab > .flexcol { min-width: 0 !important; }
 .sangue-escuro .bsa-item-editor { display: block; overflow: auto; flex: 1; min-height: 0; }
-.sangue-escuro .bsa-item-editor > .beavers-crafting { box-sizing: border-box; }
+.bsa-interface { color: var(--se-texto); font-family: var(--se-fonte-texto); }
+/* Janelas independentes e editores V2 usam o mesmo tema selecionado no sistema. */
+.bsa-interface.beavers-crafting.crafting-app,
+.bsa-interface.beavers-crafting.crafting-app.theme-dark {
+  --bc-fg: var(--se-texto);
+  --bc-muted: var(--se-texto-fraco);
+  --bc-bg-base: var(--se-fundo);
+  --bc-accent: var(--se-detalhe);
+  --bc-accent-fg: var(--se-fundo);
+  --bc-line: color-mix(in srgb, var(--se-detalhe) 25%, transparent);
+  --bc-line-strong: color-mix(in srgb, var(--se-detalhe) 55%, transparent);
+  --bc-hover: color-mix(in srgb, var(--se-detalhe) 10%, transparent);
+  --bc-sel: color-mix(in srgb, var(--se-destaque) 20%, transparent);
+  --bc-slot: var(--se-painel);
+  --bc-slot-border: var(--bc-line-strong);
+  --bc-chip: var(--se-painel);
+  --bc-input: var(--se-fundo);
+  --bc-foot: var(--se-painel);
+  --bc-side-bg: color-mix(in srgb, var(--se-painel) 85%, transparent);
+  --bc-main-bg: transparent;
+  --bc-head-bg: transparent;
+  --bc-head-fg: var(--se-texto);
+  --bc-option-bg: var(--se-painel);
+  --bc-option-sel: var(--se-destaque);
+  --bc-font-display: var(--se-fonte-titulo);
+}
+.bsa-interface.beavers-crafting.brs,
+.bsa-interface.beavers-crafting.brs.dark,
+.bsa-interface .beavers-crafting.brs,
+.bsa-interface .beavers-crafting.brs.dark {
+  --brs-acc: var(--se-detalhe);
+  --brs-acc-fg: var(--se-fundo);
+  --brs-pop: var(--se-painel);
+  --brs-pop-fg: var(--se-texto);
+}
+.bsa-interface:is(.recipe-item-sheet,.subtype-item-sheet) .window-content {
+  background: var(--se-fundo); color: var(--se-texto);
+  font-family: var(--se-fonte-texto); overflow: auto;
+}
+.bsa-interface :is(input,select,textarea,button) { font-family: inherit; }
+.sangue-escuro .bsa-fabricacao label,
+.sangue-escuro .bsa-item-editor label { flex-direction: row; align-items: center; }
+.sangue-escuro .bsa-fabricacao :is(h3,h4),
+.sangue-escuro .bsa-item-editor :is(h3,h4) { display: block; }
+.bsa-interface :is(h1,h2,h3,h4) { font-family: var(--se-fonte-titulo); }
+.bsa-crafted { color: var(--se-texto-fraco); font-size: .85em; font-weight: normal; }
+
+/* O fundo opaco do ApplicationV1 escondia o brilho usado pela ficha nativa. */
+.bsa-interface.beavers-crafting:is(.crafting-app,.recipe-item-sheet,.subtype-item-sheet) {
+  background:
+    radial-gradient(ellipse 80% 55% at 70% -8%, var(--se-brilho), transparent 70%),
+    linear-gradient(180deg, color-mix(in srgb, var(--se-fundo) 88%, #fff 4%), var(--se-fundo)) !important;
+  border-color: color-mix(in srgb, var(--se-detalhe) 40%, transparent);
+}
+.bsa-interface.beavers-crafting:is(.crafting-app,.recipe-item-sheet,.subtype-item-sheet) .window-content,
+.bsa-interface.beavers-crafting:is(.crafting-app,.recipe-item-sheet,.subtype-item-sheet) .window-header {
+  background: transparent;
+  color: var(--se-texto);
+}
+.bsa-interface.beavers-crafting .window-header { font-family: var(--se-fonte-titulo); }
